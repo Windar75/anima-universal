@@ -7,54 +7,54 @@
   "name": "anima-universal-public",
   "source": {
     "path": "anima-universal-public/SKILL.md",
-    "sha256": "bb6b1b2773087eb0da56c8cb05c1f294035fc81f3a84bb4e358c5723f97af789"
+    "sha256": "924fdacf8b04ed86c7ab7b48de91f0058a132cfa9e6426ff2f425df0d64e9004"
   },
   "targets": {
     "antigravity": {
-      "archive": "anima-universal-public-0.1.0-rc.3-antigravity.zip",
-      "bytes": 14183,
+      "archive": "anima-universal-public-0.1.0-rc.5-antigravity.zip",
+      "bytes": 16218,
       "files": {
         "plugin.json": {
           "bytes": 371,
-          "sha256": "707c04c6d63edc81acd18c0d2714b295049073d133c08fba2ad4c6a84f0f140f"
+          "sha256": "964a4e0b48325d4ed545ec5adb61a3bd2f4eb2244be3f84ed0458bcf44f2786b"
         },
         "skills/anima-memory-drive/SKILL.md": {
           "bytes": 8157,
           "sha256": "50594ac59a6d6e54a73ae3303d83174f4a92ff253e10023ad5314d04d1c42f42"
         },
         "skills/anima-universal-public/SKILL.md": {
-          "bytes": 5239,
-          "sha256": "bb6b1b2773087eb0da56c8cb05c1f294035fc81f3a84bb4e358c5723f97af789"
+          "bytes": 7274,
+          "sha256": "924fdacf8b04ed86c7ab7b48de91f0058a132cfa9e6426ff2f425df0d64e9004"
         }
       },
-      "sha256": "94481d198a5883815308800e137ec71ea1bb3b9505948d9b20603721d40ea3da"
+      "sha256": "390bc45162a242b7d259c316227b69f480c6c84182d1cb120dcda36c0808e5da"
     },
     "chatgpt-codex": {
-      "archive": "anima-universal-public-0.1.0-rc.3-chatgpt-codex.zip",
-      "bytes": 15414,
+      "archive": "anima-universal-public-0.1.0-rc.5-chatgpt-codex.zip",
+      "bytes": 17449,
       "files": {
         ".codex-plugin/plugin.json": {
           "bytes": 673,
-          "sha256": "e6e2d51d85d2daee9839c0529d8babf7dfb2c5f09078d5b9feb24a128a75a0b7"
+          "sha256": "422fd041ccdb9b47ea469ebb2ac151d66a52b373312963035abb92d0315d4c9f"
         },
         "plugin.json": {
           "bytes": 803,
-          "sha256": "6faade1774f778866e3e5772ffbc65883056661ebdf252d6cdf75d75d6f0dff9"
+          "sha256": "af46e3fa6b8de29a4fc91beeab13725695a8778cc01a7dc91c1817b52b685713"
         },
         "skills/anima-memory-drive/SKILL.md": {
           "bytes": 8157,
           "sha256": "50594ac59a6d6e54a73ae3303d83174f4a92ff253e10023ad5314d04d1c42f42"
         },
         "skills/anima-universal-public/SKILL.md": {
-          "bytes": 5239,
-          "sha256": "bb6b1b2773087eb0da56c8cb05c1f294035fc81f3a84bb4e358c5723f97af789"
+          "bytes": 7274,
+          "sha256": "924fdacf8b04ed86c7ab7b48de91f0058a132cfa9e6426ff2f425df0d64e9004"
         }
       },
-      "sha256": "cbc24a6504befe8c5804a1a183832b11615bfd95ebd9a0a3bd55752a5f7003c9"
+      "sha256": "2ea023df124534f5d7f6ed60ee7a5c7647d3925e0045297420d1837a9567b5e5"
     },
     "claude-code-marketplace": {
-      "archive": "anima-universal-public-0.1.0-rc.3-claude-code-marketplace.zip",
-      "bytes": 14978,
+      "archive": "anima-universal-public-0.1.0-rc.5-claude-code-marketplace.zip",
+      "bytes": 17013,
       "files": {
         ".claude-plugin/marketplace.json": {
           "bytes": 536,
@@ -62,51 +62,51 @@
         },
         "plugins/anima-universal-public/.claude-plugin/plugin.json": {
           "bytes": 276,
-          "sha256": "c99f22b1f3ba8e8176387f1f3872a729e71e4c7de64203ba2207c31a95b0a17c"
+          "sha256": "d66f87643caab61065e3ebf62d9fac26d4fd1821c15f26b604437235c082234d"
         },
         "plugins/anima-universal-public/skills/anima-memory-drive/SKILL.md": {
           "bytes": 8157,
           "sha256": "50594ac59a6d6e54a73ae3303d83174f4a92ff253e10023ad5314d04d1c42f42"
         },
         "plugins/anima-universal-public/skills/anima-universal-public/SKILL.md": {
-          "bytes": 5239,
-          "sha256": "bb6b1b2773087eb0da56c8cb05c1f294035fc81f3a84bb4e358c5723f97af789"
+          "bytes": 7274,
+          "sha256": "924fdacf8b04ed86c7ab7b48de91f0058a132cfa9e6426ff2f425df0d64e9004"
         }
       },
-      "sha256": "d393b3b365a45ec027f78b2b6eae325b3ddda9b255256ad14ad12936e3c7951c"
+      "sha256": "9456bc4cf72d1dcaeecebb3a6fdb6053fe9809e6f5341e8e0ac4a412485819c1"
     },
     "claude-plugin": {
-      "archive": "anima-universal-public-0.1.0-rc.3-claude-plugin.zip",
-      "bytes": 14118,
+      "archive": "anima-universal-public-0.1.0-rc.5-claude-plugin.zip",
+      "bytes": 16153,
       "files": {
         ".claude-plugin/plugin.json": {
           "bytes": 276,
-          "sha256": "c99f22b1f3ba8e8176387f1f3872a729e71e4c7de64203ba2207c31a95b0a17c"
+          "sha256": "d66f87643caab61065e3ebf62d9fac26d4fd1821c15f26b604437235c082234d"
         },
         "skills/anima-memory-drive/SKILL.md": {
           "bytes": 8157,
           "sha256": "50594ac59a6d6e54a73ae3303d83174f4a92ff253e10023ad5314d04d1c42f42"
         },
         "skills/anima-universal-public/SKILL.md": {
-          "bytes": 5239,
-          "sha256": "bb6b1b2773087eb0da56c8cb05c1f294035fc81f3a84bb4e358c5723f97af789"
+          "bytes": 7274,
+          "sha256": "924fdacf8b04ed86c7ab7b48de91f0058a132cfa9e6426ff2f425df0d64e9004"
         }
       },
-      "sha256": "c9efb2cb8f8b4fd496c3f56707c8d407211976d66a2b908b1d0478dffda5fe30"
+      "sha256": "2bbbafa0ebbb55acc6f70304141b00a5944a9025543d2fb477fa00e26433aebc"
     },
     "claude-skill": {
-      "archive": "anima-universal-public-0.1.0-rc.3-claude-skill.zip",
-      "bytes": 5399,
+      "archive": "anima-universal-public-0.1.0-rc.5-claude-skill.zip",
+      "bytes": 7434,
       "files": {
         "anima-universal-public/SKILL.md": {
-          "bytes": 5239,
-          "sha256": "bb6b1b2773087eb0da56c8cb05c1f294035fc81f3a84bb4e358c5723f97af789"
+          "bytes": 7274,
+          "sha256": "924fdacf8b04ed86c7ab7b48de91f0058a132cfa9e6426ff2f425df0d64e9004"
         }
       },
-      "sha256": "61d2915c1c5bcddcd19c79fec889f00f024353261aeba95a8541c9c234e2f7b9"
+      "sha256": "564894c0ecb443af08f901464f214410dee42c9212ba64a422b0b06aaa12dd5b"
     },
     "claude-skill-memory": {
-      "archive": "anima-universal-public-0.1.0-rc.3-claude-skill-memory.zip",
+      "archive": "anima-universal-public-0.1.0-rc.5-claude-skill-memory.zip",
       "bytes": 8309,
       "files": {
         "anima-memory-drive/SKILL.md": {
@@ -117,8 +117,8 @@
       "sha256": "ba2fe85e82ce04a62b448d1ad15cdaab53148f8019e408c3e13b5c8ea0d3c716"
     },
     "codex-local-marketplace": {
-      "archive": "anima-universal-public-0.1.0-rc.3-codex-local-marketplace.zip",
-      "bytes": 16199,
+      "archive": "anima-universal-public-0.1.0-rc.5-codex-local-marketplace.zip",
+      "bytes": 18234,
       "files": {
         ".agents/plugins/marketplace.json": {
           "bytes": 397,
@@ -126,23 +126,23 @@
         },
         "plugins/anima-universal-public/.codex-plugin/plugin.json": {
           "bytes": 673,
-          "sha256": "e6e2d51d85d2daee9839c0529d8babf7dfb2c5f09078d5b9feb24a128a75a0b7"
+          "sha256": "422fd041ccdb9b47ea469ebb2ac151d66a52b373312963035abb92d0315d4c9f"
         },
         "plugins/anima-universal-public/plugin.json": {
           "bytes": 803,
-          "sha256": "6faade1774f778866e3e5772ffbc65883056661ebdf252d6cdf75d75d6f0dff9"
+          "sha256": "af46e3fa6b8de29a4fc91beeab13725695a8778cc01a7dc91c1817b52b685713"
         },
         "plugins/anima-universal-public/skills/anima-memory-drive/SKILL.md": {
           "bytes": 8157,
           "sha256": "50594ac59a6d6e54a73ae3303d83174f4a92ff253e10023ad5314d04d1c42f42"
         },
         "plugins/anima-universal-public/skills/anima-universal-public/SKILL.md": {
-          "bytes": 5239,
-          "sha256": "bb6b1b2773087eb0da56c8cb05c1f294035fc81f3a84bb4e358c5723f97af789"
+          "bytes": 7274,
+          "sha256": "924fdacf8b04ed86c7ab7b48de91f0058a132cfa9e6426ff2f425df0d64e9004"
         }
       },
-      "sha256": "49a2bba00547a49ce1f1c203b4304baf6bf55f2e3067f6b5c7953bd06c2a7697"
+      "sha256": "c8be4d7eeb005ed5f684193e41ae1d3b2c204733a5a001b0b411d6532bf6325f"
     }
   },
-  "version": "0.1.0-rc.3"
+  "version": "0.1.0-rc.5"
 }

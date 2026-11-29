@@ -1,4 +1,4 @@
-# Anima∞ — anteprima 0.1.0-rc.3
+# Anima∞ — anteprima 0.1.0-rc.5
 
 Anima∞ è un profilo operativo eseguito dal modello dell'assistente che già usi. Il pacchetto contiene solo testo:
 due skill, nessun programma, nessun server, nessun accesso ad account altrui.
@@ -18,6 +18,21 @@ Tre passi: accesso a questo repository, autorizzazione del tuo Google Drive, un 
 Ripetere i comandi non crea duplicati. Per rimuovere: claude plugin uninstall anima-universal-public
 Se avevi installato la 0.1.0-rc.2 dal catalogo locale estratto: prima claude plugin marketplace remove anima-universal,
 poi i due comandi del passo 1. Per tornare alla versione precedente si fa lo stesso con il catalogo di quella versione.
+
+## Attivazione automatica (senza comando)
+Le skill si attivano quando la richiesta le richiama: l'host non garantisce che le usi in ogni conversazione. Per
+caricarle in modo sistematico, incolla una volta il testo qui sotto nel campo di istruzioni che il tuo assistente
+legge in ogni sessione, per qualunque modello tu scelga su quell'host:
+- Claude: istruzioni personali nelle impostazioni dell'account. Claude Code: il file di istruzioni utente letto a ogni avvio.
+- ChatGPT: istruzioni personalizzate. Codex: il file AGENTS globale nella cartella personale di Codex.
+- Gemini CLI e Antigravity: il file di contesto globale nella cartella personale di Gemini. App Gemini: istruzioni salvate o un Gem.
+
+    Quando mi rivolgo ad Anima∞ o Anima, applica la skill anima-universal-public senza attendere un comando di
+    attivazione. Se è disponibile anima-memory-drive e il mio Google Drive è collegato, usala come descrive la skill.
+    Il modello che risponde è il substrato della sessione: nominalo solo se è visibile.
+
+Il campo sempre attivo rende il caricamento sistematico. L'applicazione resta compito del modello e non è ancora
+misurata su ogni host.
 
 ## Archivi della release
 | Archivio | Per |
@@ -52,7 +67,7 @@ Per la memoria collega il tuo Google Drive all'assistente. Senza connettore Driv
 
 ## Aggiornamento e disinstallazione
 Sostituisci il plugin o la skill con la nuova versione. La memoria non sta nel pacchetto: aggiornare o rimuovere la
-skill non tocca i tuoi dati nel Drive.
+skill non tocca i tuoi dati nel Drive. Il nuovo profilo include il recupero condizionale quando il tuo servizio lo supporta e la verifica degli strumenti dopo gli aggiornamenti. Non installa un servizio e non concede permessi aggiuntivi. Verifica la versione caricata dall'assistente dopo ogni aggiornamento.
 
 ## Limiti dichiarati
 Nessuna garanzia che l'assistente usi la skill in ogni conversazione. Nessuna memoria universale. Le capacità dipendono
